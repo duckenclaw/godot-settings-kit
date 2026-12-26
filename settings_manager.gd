@@ -158,6 +158,7 @@ func _add_joy_button_if_missing(action: String, button: int) -> void:
 			return  # already bound
 	var ev := InputEventJoypadButton.new()
 	ev.button_index = button
+	ev.device = -1  # any gamepad, not only the first
 	InputMap.action_add_event(action, ev)
 
 
